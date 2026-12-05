@@ -1,0 +1,33 @@
+# Terraform state can contain secrets (Cognito client secrets, tokens)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+*.tfplan
+
+# Local scratch: tokens, CLI outputs, edited JSON from labs
+scratch/
+out.json
+rt.json
+update.json
+
+# Private notes, kept local only
+Docs/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
